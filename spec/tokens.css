@@ -1,0 +1,59 @@
+/* TopLife 设计 Token — 直接 import 或拷进你的全局样式。值取自原型实测。 */
+:root {
+  /* —— 品牌主色 —— */
+  --tl-teal: #00b7ae;            /* 主青绿：强调、选中、主按钮 */
+  --tl-teal-deep: #038e88;       /* 深青：选中态文字 */
+  --tl-teal-50: #e9faff;         /* 浅青底：选中态背景、chip 背景 */
+  --tl-header: linear-gradient(140deg, #2dd4cc 0%, #00b7ae 56%, #03b4ae 100%); /* 顶部 header 渐变 */
+  --tl-btn: linear-gradient(135deg, #2dd4cc, #00b7ae);  /* 青绿按钮渐变 */
+
+  /* —— 中性色 —— */
+  --tl-bg: #f8fafc;              /* 页面底 */
+  --tl-bg-alt: #f4f6f8;          /* 内容区底（更暖灰） */
+  --tl-border: #e2e8f0;          /* 分隔线/描边 */
+  --tl-border-soft: #eef2f6;     /* 更浅描边 */
+  --tl-text: #1f2937;            /* 主文字 */
+  --tl-text-2: #475569;          /* 次文字 */
+  --tl-text-3: #6b7280;          /* 弱文字 */
+  --tl-text-4: #94a3b8;          /* 最弱文字/占位 */
+  --tl-text-5: #9aa4ae;          /* 灰提示 */
+
+  /* —— 强调 / 状态色 —— */
+  --tl-orange: #fb8743;          /* 活动/提示橙 */
+  --tl-orange-grad: linear-gradient(90deg, #ff7a45, #ff5a3c); /* 报名中角标 */
+  --tl-red: #e0524b;             /* 费用/警示 */
+  --tl-red-dot: #ff5a3c;         /* 红点 */
+  --tl-gold-bg: #f7eedb;         /* 勋章底 */
+  --tl-gold-text: #8a6d3b;       /* 勋章字 */
+  --tl-boss-bg: #16181c;         /* BOSS 黑徽标 */
+  --tl-creator-grad: linear-gradient(135deg, #fff5e0, #ffe9c2); /* 优质创作者徽标底 */
+
+  /* —— 圆角 —— */
+  --tl-r-card: 14px;
+  --tl-r-sheet: 16px;
+  --tl-r-chip: 16px;
+  --tl-r-badge: 7px;
+  --tl-r-phone: 30px;
+
+  /* —— 阴影 —— */
+  --tl-shadow-card: 0 1px 8px rgba(20,40,55,0.06);
+  --tl-shadow-float: 0 24px 70px rgba(15,40,55,0.28);
+  --tl-shadow-nav: 0 -2px 16px rgba(60,90,100,0.06);
+
+  /* —— 字号梯度 —— */
+  --tl-fs-title: 17px;   /* 频道标题/选中 */
+  --tl-fs-body: 14px;    /* 正文 */
+  --tl-fs-card: 13.5px;  /* 卡片标题 */
+  --tl-fs-sm: 12px;      /* 次要 */
+  --tl-fs-xs: 11px;      /* 标签/作者 */
+  --tl-fs-badge: 9px;    /* 小徽标 */
+
+  /* —— 字体 —— */
+  --tl-font: 'Noto Sans SC', -apple-system, BlinkMacSystemFont, 'PingFang SC', sans-serif;
+
+  /* —— 布局 —— */
+  --tl-frame-w: 412px;   /* 设计基准宽（H5 用 100vw 自适应） */
+  --tl-frame-h: 862px;
+  --tl-nav-h: 76px;      /* 底部 Tab 栏高 */
+  --tl-hit: 44px;        /* 最小点击区 */
+}

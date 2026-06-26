@@ -1,0 +1,81 @@
+{
+  "_note": "其余常量数据集合：当前用户、金币经济、个人内容、汇率、海报、发布相关。",
+
+  "currentUser": {
+    "name": "Owen Rui", "avatar": "1472099645785-5658abf4ff4e", "team": "星耀团队",
+    "signature": "每一次沟通，都是机会的种子", "tags": ["内勤", "优质创作者"],
+    "follows": 36, "fans": 128, "praised": "1.2k", "coins": 128, "medalCount": 12
+  },
+
+  "coin": {
+    "initial": 128,
+    "signReward": 5,
+    "rechargeTiers": [6, 30, 68, 128, 328, 648],
+    "iiqeCost": 100,
+    "lotteryCost": 10,
+    "lotteryPrizes": ["+5 金币", "谢谢参与", "+20 金币", "勋章 ×1", "+10 金币", "挂件 ×1", "+50 金币", "再来一次"]
+  },
+
+  "medals": [
+    { "e": "🏅", "n": "签到达人", "got": true }, { "e": "🎓", "n": "学习先锋", "got": true },
+    { "e": "✍️", "n": "原创作者", "got": true }, { "e": "🔥", "n": "人气王", "got": false },
+    { "e": "💎", "n": "钻石会员", "got": false }, { "e": "🚀", "n": "增员之星", "got": false }
+  ],
+  "pendants": [
+    { "e": "👑", "n": "皇冠", "got": true }, { "e": "🌟", "n": "星耀", "got": true },
+    { "e": "🐝", "n": "蜜蜂", "got": false }, { "e": "🌈", "n": "彩虹", "got": false }
+  ],
+
+  "profile": {
+    "tabs": ["动态", "评论", "收藏", "点赞", "打赏"],
+    "subFilter": ["全部", "朋友圈", "知识库", "课程"],
+    "note": "动态 Tab 仅含朋友圈/知识库；其它 Tab 含课程。pool 中 likes 为数字或'1.2万'等字符串。photo=Unsplash id。",
+    "pool": [
+      { "type": "朋友圈", "cover": "1559526324-4b87b5e36e44", "title": "港险分红实现率，一文讲透真相", "tag": "港险分红", "likes": 128 },
+      { "type": "朋友圈", "isText": true, "text": "认知决定格局，做难而正确的事，时间会给答案。", "tag": "展业心得", "likes": 37 },
+      { "type": "朋友圈", "cover": "1522071820081-009f0129c71c", "title": "周末团队培训日常", "tag": "团队日常", "likes": 41 },
+      { "type": "知识库", "cover": "1450101499163-c8848c66ca85", "title": "客户最常问的 10 个问题", "tag": "获客", "likes": 97 },
+      { "type": "知识库", "cover": "1536599018102-9f803c140fc1", "title": "带客户赴港签单的全流程记录", "tag": "展业实战", "likes": 86 },
+      { "type": "知识库", "cover": "1590283603385-17ffb3a7f29f", "title": "复利的力量 · 长期主义", "tag": "理财", "likes": 58 },
+      { "type": "课程", "cover": "1551288049-bebda4e38f71", "title": "周大福·繽裕指數型萬用保險", "tag": "保司培训", "likes": "1.2万", "isCourse": true },
+      { "type": "课程", "cover": "1531482615713-2afd69097998", "title": "有才：从0到资深总监", "tag": "助跑者第一", "likes": "4.6万", "isCourse": true },
+      { "type": "课程", "cover": "1612831455359-970e23a1e4e9", "title": "二季度标保盘点 · 财经晨报", "tag": "财经晨报", "likes": "8650", "isCourse": true }
+    ]
+  },
+
+  "publish": {
+    "categories": ["行业动态", "政策法规", "产品学习", "市场趋势", "客户案例", "公司资讯", "团队活动", "培训纪要"],
+    "maxImages": 9,
+    "privacy": ["所有人可见", "仅自己可见"],
+    "cardTemplates": ["品牌青绿", "金句衬线", "极简白", "深色夜间"]
+  },
+
+  "rate": {
+    "_note": "汇率工具（rate / rateDetail 浮层）。以 AIA 为例的牌价。",
+    "companies": ["AIA", "AXA", "Prudential", "Zurich", "Sun Life", "YF Life", "China Life Overseas", "Manulife", "BOC Life", "FWD"],
+    "aiaRates": [
+      { "cur": "美元", "rate": "7.8375" }, { "cur": "加拿大元", "rate": "5.6912" },
+      { "cur": "瑞士法郎", "rate": "9.8539" }, { "cur": "英镑", "rate": "10.509" },
+      { "cur": "披索", "rate": "0.1299" }, { "cur": "澳门币", "rate": "0.9704" },
+      { "cur": "新台币", "rate": "0.2481" }, { "cur": "新加坡元", "rate": "6.1092" },
+      { "cur": "纽西兰元", "rate": "4.5584" }, { "cur": "欧罗", "rate": "9.0826" }
+    ]
+  },
+
+  "posterCompanies": [
+    { "cn": "友邦保险", "en": "AIA Hong Kong" }, { "cn": "安盛保险", "en": "AXA Hong Kong" },
+    { "cn": "保诚保险", "en": "Prudential Hong Kong" }, { "cn": "苏黎世保险", "en": "Zurich Hong Kong" },
+    { "cn": "永明金融", "en": "Sun Life Hong Kong" }, { "cn": "万通保险", "en": "YF Life" },
+    { "cn": "中国人寿（海外）", "en": "China Life Overseas" }, { "cn": "宏利保险", "en": "Manulife Hong Kong" },
+    { "cn": "中银人寿", "en": "BOC Life" }, { "cn": "富卫保险", "en": "FWD Hong Kong" }
+  ],
+
+  "videoScript": [
+    { "no": 1, "time": "00:03", "title": "开场 · 品牌焕新", "text": "本页为大会开场，介绍本次平台大会主题\"一路同行 马力加 Bay\"，并预告品牌 VI 系统全面升级。" },
+    { "no": 2, "time": "01:47", "title": "双 B Logo 解读", "text": "新版 Logo 升级为双 B 结构，象征\"背靠背\"的托付感与资源汇聚。" },
+    { "no": 3, "time": "02:08", "title": "5 月业绩盘点", "text": "截至 5 月 27 日，二季度标保达 3000 多万美金，首年保费达 1.12 亿美金。" },
+    { "no": 4, "time": "03:36", "title": "保司排名", "text": "万通保险凭借\"富饶赢家\"等产品在首年保费与标保排名中均列第一。" },
+    { "no": 5, "time": "05:38", "title": "基本法修订", "text": "为优化团队结构，会议对基本法中的招募权限及晋升机制进行了调整说明。" },
+    { "no": 6, "time": "06:25", "title": "招募策略", "text": "公布新的招募激励与转介奖励方案，鼓励伙伴拓展高质量增员。" }
+  ]
+}
