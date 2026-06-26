@@ -2,7 +2,7 @@
 <html>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script src="./support.js"></script>
 </head>
 <body>
@@ -17,6 +17,32 @@
   .bb-scroll::-webkit-scrollbar { width: 0; height: 0; }
   @keyframes bbup { from { transform: translateY(14px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
   @keyframes fdrop { from { transform: translateY(-8px); opacity: 0; } to { transform: translateY(0); opacity: 1; } }
+  @media (max-width: 600px) {
+    html, body {
+      width: 100%;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow: hidden;
+      background: #f8fafc;
+    }
+    #dc-root > .sc-host > div {
+      min-height: 100vh !important;
+      min-height: 100dvh !important;
+      height: 100vh !important;
+      height: 100dvh !important;
+      padding: 0 !important;
+      align-items: stretch !important;
+      justify-content: flex-start !important;
+      background: #f8fafc !important;
+    }
+    #dc-root > .sc-host > div > div {
+      width: 100% !important;
+      height: 100vh !important;
+      height: 100dvh !important;
+      border-radius: 0 !important;
+      box-shadow: none !important;
+    }
+  }
 </style>
 </helmet>
 <div style="min-height: 100vh; width: 100%; background: #e9eef3; display: flex; align-items: center; justify-content: center; padding: 32px 0; font-family: 'Noto Sans SC', -apple-system, sans-serif;">
